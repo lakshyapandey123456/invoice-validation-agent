@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # invoice-validation-agent
 
 **An LLM reads supplier invoices. Code decides whether to pay them.**
@@ -103,3 +104,6 @@ Paying the wrong invoice is expensive, and paying a fraudster's bank account is 
 ---
 
 Built by [Rodrigo Reis](https://github.com/rodrigoreisbr-tech). MIT license. · More projects and case studies at [godatablue.com](https://www.godatablue.com/en/projects/)
+=======
+# invoice-validation-agent
+>>>>>>> f6ce83121ca16d3c7dbfb831d2299f74902a6261
